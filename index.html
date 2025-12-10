@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="py-4 bg-white shadow-sm">
+    <div class="container d-flex align-items-center justify-content-between">
+      <h1 class="h4 mb-0">Photography Gallery</h1>
+      <small class="text-muted">Responsive gallery • Bootstrap grid • Carousel</small>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="mb-5">
+      <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner rounded-3 shadow-sm overflow-hidden">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1400" class="d-block w-100 carousel-img" alt="Landscape 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h5>Landscape</h5>
+              <p>Golden hour capture.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1400" class="d-block w-100 carousel-img" alt="Street 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h5>Street City</h5>
+              <p>Evening rush stills.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/p1.jpeg" class="d-block w-100 carousel-img" alt="Street 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h5>Street City</h5>
+              <p>Evening rush stills.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/p6.jpg" class="d-block w-100 carousel-img" alt="Street 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h5>Street City</h5>
+              <p>Evening rush stills.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/p2.jpeg" class="d-block w-100 carousel-img" alt="Street 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h5>Street City</h5>
+              <p>Evening rush stills.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1400" class="d-block w-100 carousel-img" alt="Portrait 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h5>Portrait Classic</h5>
+              <p>Studio light highlight.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="h5 mb-4">Gallery</h2>
+      <div class="row g-4">
+        <!-- 1-11 placeholders -->
+        <!-- Replace src with your 11 photos later -->
+        <!-- 1 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p1.jpeg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 2 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p2.jpeg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 3 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p3.jpeg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 4 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p4.jpeg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 5 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p5.jpg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 6 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p6.jpg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 7 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p7.jpg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 8 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p8.jpg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 9 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p9.jpeg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 10 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p10.jpg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+        <!-- 11 -->
+        <div class="col-md-3"><div class="card gallery-card"><img src="images/p11.jpg" class="card-img-top"><div class="card-body"><h6 class="card-title"></h6></div></div></div>
+      </div>
+    </section>
+      <h2 class="h5 mb-4">Gallery</h2>
+      <div class="row g-4">
+        <!-- 1 -->
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?w=800" class="card-img-top" alt="Landscape A">
+            <div class="card-body"><h6 class="card-title">Landscape</h6></div>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="images/p12.jpg" class="card-img-top" alt="Street A">
+            <div class="card-body"><h6 class="card-title">Street</h6></div>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=800" class="card-img-top" alt="Portrait A">
+            <div class="card-body"><h6 class="card-title">Portrait</h6></div>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=800" class="card-img-top" alt="Landscape B">
+            <div class="card-body"><h6 class="card-title">Landscape</h6></div>
+          </div>
+        </div>
+        
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" class="card-img-top" alt="Street B">
+            <div class="card-body"><h6 class="card-title">Street</h6></div>
+          </div>
+        </div>
+        
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800" class="card-img-top" alt="Portrait B">
+            <div class="card-body"><h6 class="card-title">Portrait</h6></div>
+          </div>
+        </div>
+        
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800" class="card-img-top" alt="Landscape C">
+            <div class="card-body"><h6 class="card-title">Landscape</h6></div>
+          </div>
+        </div>
+     
+        <div class="col-md-3">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=800" class="card-img-top" alt="Street C">
+            <div class="card-body"><h6 class="card-title">Street</h6></div>
+          </div>
+        </div>
+      </div>
+    </section>
+      <h2 class="h5 mb-4">Gallery</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?w=800" class="card-img-top" alt="Landscape A">
+            <div class="card-body">
+              <h6 class="card-title">Landscape</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card gallery-card">
+            <img src="images/p13.jpg" class="card-img-top" alt="Street A">
+            <div class="card-body">
+              <h6 class="card-title">Street</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=800" class="card-img-top" alt="Portrait A">
+            <div class="card-body">
+              <h6 class="card-title">Portrait</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
+

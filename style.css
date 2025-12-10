@@ -1,0 +1,9 @@
+body{background:#f8f9fa;font-family:system-ui,Arial}
+h1,h2{font-weight:600}
+.carousel-img{height:360px;object-fit:cover;border-radius:12px}
+.gallery-card{border:none;border-radius:12px;overflow:hidden;transition:.3s ease}
+.gallery-card img{height:230px;object-fit:cover}
+.gallery-card:hover{transform:scale(1.03);box-shadow:0 4px 18px rgba(0,0,0,0.18)}
+.card-body{padding:.9rem 1rem}
+.card-title{font-size:.9rem;text-transform:uppercase;letter-spacing:.6px}
+@media (min-width:1200px){.gallery-card img{height:260px}}
